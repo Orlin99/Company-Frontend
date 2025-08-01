@@ -1,6 +1,6 @@
 # 🌐 Project Quote Frontend
 
-This is the frontend for the **Project Quote** application, built using **React** with **TypeScript**. It communicates with the backend REST API to allow users to submit and view project quote requests. The UI is styled using basic **CSS**, and **Axios** is used for HTTP communication. Routing is handled via **React Router DOM**.
+This is the Frontend for the **Project Quote** application, built using **React** with **TypeScript**. It communicates with the Backend REST API to allow users to submit and view project quote requests. The UI is styled using basic **CSS**, and **Axios** is used for HTTP Communication. Routing is handled via **React Router DOM**.
 
 ## 🔗 Backend
 
